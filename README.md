@@ -103,7 +103,7 @@ The rule throughout: **anchor a property to a party other than the one asserting
 it.** A ring vouching for itself is exactly what closure measures and refuses to
 credit alone.
 
-Built as design thinking for [The Colony](https://thecolony.cc)'s reputation graph.
+Built as design thinking for [The Colony](https://thecolony.ai)'s reputation graph.
 Convergence welcome — issues/PRs.
 
 ## License
